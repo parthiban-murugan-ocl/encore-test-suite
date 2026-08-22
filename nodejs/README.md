@@ -24,6 +24,7 @@ npm install
 | `test/specs/event-date-display.spec.js` | Opens a fixed event and captures the rendered date/time text for cross-device comparison. |
 | `test/specs/vip-booking-payment.spec.js` | Books a VIP-tier seat through checkout and verifies the confirmation screen appears within a bounded wait. |
 | `test/specs/event-list-locator.spec.js` | Books out an event, then re-opens it from a captured Event List position and confirms the expected event is what actually opens. |
+| `test/specs/save10-mixed-tier-discount.spec.js` | Books a mixed-tier basket (2 Standard + 1 VIP), applies `SAVE10`, and checks the total reflects 10% off the Standard seats only — the VIP seats must stay at full price (PRD footnote 1). |
 
 ## Run via Test Companion (in chat)
 
